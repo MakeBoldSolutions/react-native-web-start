@@ -74,10 +74,10 @@ the alerts and close superseded PRs if Dependabot has not done so automatically.
 
 | PRs | Disposition |
 | --- | --- |
-| [#96](https://github.com/markhazleton/react-native-web-start/pull/96), [#95](https://github.com/markhazleton/react-native-web-start/pull/95), [#94](https://github.com/markhazleton/react-native-web-start/pull/94), [#93](https://github.com/markhazleton/react-native-web-start/pull/93), [#92](https://github.com/markhazleton/react-native-web-start/pull/92), [#89](https://github.com/markhazleton/react-native-web-start/pull/89), [#86](https://github.com/markhazleton/react-native-web-start/pull/86) | Covered locally: source-map-js 1.2.2, Vite 8.3.4, compression 1.8.2, shell-quote 1.12.0, brace-expansion 1.1.21, js-yaml 3.15.2, joi 17.13.8. |
-| [#91](https://github.com/markhazleton/react-native-web-start/pull/91) | Grouped updates are covered by equal/newer retained direct dependencies; unused dependencies were removed. |
-| [#79](https://github.com/markhazleton/react-native-web-start/pull/79) | Superseded by removing unused @babel/preset-env. |
-| [#80](https://github.com/markhazleton/react-native-web-start/pull/80), [#78](https://github.com/markhazleton/react-native-web-start/pull/78) | Defer Babel runtime 8 and TypeScript 7 pending toolchain compatibility. |
+| [#96](https://github.com/MakeBoldSolutions/react-native-web-start/pull/96), [#95](https://github.com/MakeBoldSolutions/react-native-web-start/pull/95), [#94](https://github.com/MakeBoldSolutions/react-native-web-start/pull/94), [#93](https://github.com/MakeBoldSolutions/react-native-web-start/pull/93), [#92](https://github.com/MakeBoldSolutions/react-native-web-start/pull/92), [#89](https://github.com/MakeBoldSolutions/react-native-web-start/pull/89), [#86](https://github.com/MakeBoldSolutions/react-native-web-start/pull/86) | Covered locally: source-map-js 1.2.2, Vite 8.3.4, compression 1.8.2, shell-quote 1.12.0, brace-expansion 1.1.21, js-yaml 3.15.2, joi 17.13.8. |
+| [#91](https://github.com/MakeBoldSolutions/react-native-web-start/pull/91) | Grouped updates are covered by equal/newer retained direct dependencies; unused dependencies were removed. |
+| [#79](https://github.com/MakeBoldSolutions/react-native-web-start/pull/79) | Superseded by removing unused @babel/preset-env. |
+| [#80](https://github.com/MakeBoldSolutions/react-native-web-start/pull/80), [#78](https://github.com/MakeBoldSolutions/react-native-web-start/pull/78) | Defer Babel runtime 8 and TypeScript 7 pending toolchain compatibility. |
 
 GitHub currently lists 11 open Dependabot alerts on its default-branch lockfile.
 Local audit retains only the braces and sprintf-js advisory families. The

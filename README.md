@@ -4,11 +4,11 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0.2-blue.svg)](https://www.typescriptlang.org/)
 [![React Native](https://img.shields.io/badge/React%20Native-0.85.0-blue.svg)](https://reactnative.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8.0.8-646CFF.svg)](https://vitejs.dev/)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen.svg)](https://markhazleton.github.io/react-native-web-start)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen.svg)](https://makeboldsolutions.github.io/react-native-web-start)
 
 > **A production-ready, enterprise-grade starter template for building cross-platform applications using React Native Web, Vite, and TypeScript. Write once, deploy everywhere: Web, iOS, and Android.**
 
-🌟 **[Live Demo](https://markhazleton.github.io/react-native-web-start)** | 📚 **[Documentation](./documentation/)** | 🐛 **[Issues](https://github.com/markhazleton/react-native-web-start/issues)** | 💬 **[Discussions](https://github.com/markhazleton/react-native-web-start/discussions)**
+🌟 **[Live Demo](https://makeboldsolutions.github.io/react-native-web-start)** | 📚 **[Documentation](./documentation/)** | 🐛 **[Issues](https://github.com/MakeBoldSolutions/react-native-web-start/issues)** | 💬 **[Discussions](https://github.com/MakeBoldSolutions/react-native-web-start/discussions)**
 
 ---
 
@@ -39,7 +39,7 @@
 
 React Native Web Start is a production-ready starter template demonstrating cross-platform development with React Native Web, Vite, and TypeScript. Write once, deploy everywhere: Web, iOS, and Android.
 
-**Live Site**: [https://markhazleton.github.io/react-native-web-start/](https://markhazleton.github.io/react-native-web-start/)
+**Live Site**: [https://makeboldsolutions.github.io/react-native-web-start/](https://makeboldsolutions.github.io/react-native-web-start/)
 
 > Built by [Mark Hazleton](https://markhazleton.com) — Solutions Architect
 > React Native Web Start is part of the [Make Bold Spark](https://makeboldspark.com) portfolio of technical demonstrations.
@@ -154,7 +154,7 @@ react-native-web-start/
 
 ```bash
 # Clone and setup
-git clone https://github.com/markhazleton/react-native-web-start.git
+git clone https://github.com/MakeBoldSolutions/react-native-web-start.git
 cd react-native-web-start
 npm install
 npm run web
@@ -308,7 +308,7 @@ npm run preview           # Serve locally to test
 npm run deploy            # Deploys to GitHub Pages
 ```
 
-✅ **Live Demo**: [https://markhazleton.github.io/react-native-web-start](https://markhazleton.github.io/react-native-web-start)
+✅ **Live Demo**: [https://makeboldsolutions.github.io/react-native-web-start](https://makeboldsolutions.github.io/react-native-web-start)
 
 #### **Other Platforms**
 
@@ -548,9 +548,9 @@ We welcome contributions! Please see our contributing guidelines:
 
 ### **🆘 Need Help?**
 
-- 🐛 **Bug Reports**: [Create an issue](https://github.com/markhazleton/react-native-web-start/issues/new?template=bug_report.md)
-- 💡 **Feature Requests**: [Request a feature](https://github.com/markhazleton/react-native-web-start/issues/new?template=feature_request.md)
-- ❓ **Questions**: [Start a discussion](https://github.com/markhazleton/react-native-web-start/discussions)
+- 🐛 **Bug Reports**: [Create an issue](https://github.com/MakeBoldSolutions/react-native-web-start/issues/new?template=bug_report.md)
+- 💡 **Feature Requests**: [Request a feature](https://github.com/MakeBoldSolutions/react-native-web-start/issues/new?template=feature_request.md)
+- ❓ **Questions**: [Start a discussion](https://github.com/MakeBoldSolutions/react-native-web-start/discussions)
 - 📚 **Documentation**: [Browse our docs](./documentation/)
 
 ### **🌟 Show Your Support**
@@ -564,7 +564,7 @@ We welcome contributions! Please see our contributing guidelines:
 
 **🚀 Ready to build something amazing?**
 
-[**Get Started Now**](https://github.com/markhazleton/react-native-web-start/generate) | [**View Live Demo**](https://markhazleton.github.io/react-native-web-start) | [**Read the Docs**](./documentation/)
+[**Get Started Now**](https://github.com/MakeBoldSolutions/react-native-web-start/generate) | [**View Live Demo**](https://makeboldsolutions.github.io/react-native-web-start) | [**Read the Docs**](./documentation/)
 
 ---
 
@@ -580,7 +580,7 @@ We welcome contributions! Please see our contributing guidelines:
 
 ```bash
 # Quick Setup
-git clone https://github.com/markhazleton/react-native-web-start.git
+git clone https://github.com/MakeBoldSolutions/react-native-web-start.git
 cd react-native-web-start
 npm install --legacy-peer-deps
 npm run dev  # Web development
@@ -602,15 +602,15 @@ npm run deploy    # Deploy to GitHub Pages
 
 ### **📚 Key Documentation**
 
-- **[Live Demo](https://markhazleton.github.io/react-native-web-start)** - See it in action
+- **[Live Demo](https://makeboldsolutions.github.io/react-native-web-start)** - See it in action
 - **[Complete Setup Guide](./documentation/COMPLETE_SETUP_GUIDE.md)** - Detailed instructions
 - **[Project Summary](./documentation/PROJECT_SUMMARY.md)** - Architecture overview  
 - **[API Integration Guide](./documentation/JOKE_FUNCTIONALITY_ANALYSIS.md)** - Technical deep dive
 
 ### **� Support**
 
-- � **Issues**: [GitHub Issues](https://github.com/markhazleton/react-native-web-start/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/markhazleton/react-native-web-start/discussions)
+- � **Issues**: [GitHub Issues](https://github.com/MakeBoldSolutions/react-native-web-start/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/MakeBoldSolutions/react-native-web-start/discussions)
 - ⭐ **Star**: If this helps you, please star the repo!
 
 ---

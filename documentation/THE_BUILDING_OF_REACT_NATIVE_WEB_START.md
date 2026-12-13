@@ -54,7 +54,7 @@ The journey began with a simple `git init` command, but the planning that preced
 mkdir react-native-web-start
 cd react-native-web-start
 git init
-git remote add origin https://github.com/markhazleton/react-native-web-start.git
+git remote add origin https://github.com/MakeBoldSolutions/react-native-web-start.git
 ```
 
 ### Repository Structure Philosophy
@@ -153,7 +153,7 @@ The `package.json` file serves as the project's command center. I designed it wi
   "version": "1.0.0",
   "type": "module",
   "description": "A React Native Web starter application using Vite for web and React Native CLI for mobile",
-  "homepage": "https://markhazleton.github.io/react-native-web-start",
+  "homepage": "https://makeboldsolutions.github.io/react-native-web-start",
   "keywords": [
     "react-native",
     "react-native-web",
@@ -373,7 +373,7 @@ const Footer: React.FC<FooterProps> = ({ style }) => {
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>Quick Links</Text>
           <TouchableOpacity
-            onPress={() => handleLinkPress('https://github.com/markhazleton/react-native-web-start')}
+            onPress={() => handleLinkPress('https://github.com/MakeBoldSolutions/react-native-web-start')}
           >
             <Text style={styles.link}>GitHub Repository</Text>
           </TouchableOpacity>
@@ -557,7 +557,7 @@ ${error instanceof Error ? error.message : 'Unknown error'}
 
 **Alternative Access:**
 You can view this documentation directly on GitHub: 
-[${filename}](https://github.com/markhazleton/react-native-web-start/blob/main/documentation/${filename})
+[${filename}](https://github.com/MakeBoldSolutions/react-native-web-start/blob/main/documentation/${filename})
 
 ---
 
@@ -926,7 +926,7 @@ One of the most complex issues was handling GitHub Pages' subpath routing. GitHu
 **Problem:**
 
 - Development: `http://localhost:5173/`
-- GitHub Pages: `https://markhazleton.github.io/react-native-web-start/`
+- GitHub Pages: `https://makeboldsolutions.github.io/react-native-web-start/`
 
 **Solution:**
 
@@ -1015,17 +1015,17 @@ As someone who builds web applications professionally, SEO was a critical consid
   <meta property="og:title" content="React Native Web Vite Starter" />
   <meta property="og:description" content="Production-ready starter template for cross-platform applications using React Native Web, Vite, and TypeScript" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://markhazleton.github.io/react-native-web-start" />
-  <meta property="og:image" content="https://markhazleton.github.io/react-native-web-start/og-image.png" />
+  <meta property="og:url" content="https://makeboldsolutions.github.io/react-native-web-start" />
+  <meta property="og:image" content="https://makeboldsolutions.github.io/react-native-web-start/og-image.png" />
   
   <!-- Twitter Card Tags -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="React Native Web Vite Starter" />
   <meta name="twitter:description" content="Production-ready starter template for cross-platform applications" />
-  <meta name="twitter:image" content="https://markhazleton.github.io/react-native-web-start/twitter-image.png" />
+  <meta name="twitter:image" content="https://makeboldsolutions.github.io/react-native-web-start/twitter-image.png" />
   
   <!-- Additional SEO Tags -->
-  <link rel="canonical" href="https://markhazleton.github.io/react-native-web-start" />
+  <link rel="canonical" href="https://makeboldsolutions.github.io/react-native-web-start" />
   <meta name="robots" content="index, follow" />
   <meta name="googlebot" content="index, follow" />
 </head>

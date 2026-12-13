@@ -100,13 +100,13 @@ function generateReport() {
   
   console.log(`${BLUE}🌐 Live URLs${RESET}`);
   console.log('============');
-  console.log('📱 Live App: https://markhazleton.github.io/react-native-web-start');
-  console.log('📚 Documentation Index: https://markhazleton.github.io/react-native-web-start/documentation/README.md');
-  console.log('🔧 Complete Setup Guide: https://markhazleton.github.io/react-native-web-start/documentation/COMPLETE_SETUP_GUIDE.md');
-  console.log('📋 Project Summary: https://markhazleton.github.io/react-native-web-start/documentation/PROJECT_SUMMARY.md');
-  console.log('🎭 Joke Analysis: https://markhazleton.github.io/react-native-web-start/documentation/JOKE_FUNCTIONALITY_ANALYSIS.md');
-  console.log('⚙️ Setup Guide: https://markhazleton.github.io/react-native-web-start/documentation/SETUP_GUIDE.md');
-  console.log('🚀 GitHub Pages Guide: https://markhazleton.github.io/react-native-web-start/documentation/GITHUB_PAGES_PUBLISHING.md');
+  console.log('📱 Live App: https://makeboldsolutions.github.io/react-native-web-start');
+  console.log('📚 Documentation Index: https://makeboldsolutions.github.io/react-native-web-start/documentation/README.md');
+  console.log('🔧 Complete Setup Guide: https://makeboldsolutions.github.io/react-native-web-start/documentation/COMPLETE_SETUP_GUIDE.md');
+  console.log('📋 Project Summary: https://makeboldsolutions.github.io/react-native-web-start/documentation/PROJECT_SUMMARY.md');
+  console.log('🎭 Joke Analysis: https://makeboldsolutions.github.io/react-native-web-start/documentation/JOKE_FUNCTIONALITY_ANALYSIS.md');
+  console.log('⚙️ Setup Guide: https://makeboldsolutions.github.io/react-native-web-start/documentation/SETUP_GUIDE.md');
+  console.log('🚀 GitHub Pages Guide: https://makeboldsolutions.github.io/react-native-web-start/documentation/GITHUB_PAGES_PUBLISHING.md');
   console.log('');
   
   console.log(`${BLUE}🚀 Quick Commands${RESET}`);

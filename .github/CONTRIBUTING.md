@@ -345,8 +345,8 @@ Our mission is to provide:
 ## 📞 Contact
 
 - **Project Maintainer**: [Mark Hazleton](https://github.com/markhazleton)
-- **Issues**: [GitHub Issues](https://github.com/markhazleton/react-native-web-start/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/markhazleton/react-native-web-start/discussions)
+- **Issues**: [GitHub Issues](https://github.com/MakeBoldSolutions/react-native-web-start/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/MakeBoldSolutions/react-native-web-start/discussions)
 
 ---
 

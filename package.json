@@ -4,13 +4,13 @@
   "version": "1.0.0",
   "type": "module",
   "description": "A React Native Web starter application using Vite for web and React Native CLI for mobile",
-  "homepage": "https://markhazleton.github.io/react-native-web-start",
+  "homepage": "https://makeboldsolutions.github.io/react-native-web-start",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/markhazleton/react-native-web-start.git"
+    "url": "git+https://github.com/MakeBoldSolutions/react-native-web-start.git"
   },
   "bugs": {
-    "url": "https://github.com/markhazleton/react-native-web-start/issues"
+    "url": "https://github.com/MakeBoldSolutions/react-native-web-start/issues"
   },
   "keywords": [
     "react-native",

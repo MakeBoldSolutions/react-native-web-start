@@ -210,7 +210,7 @@ The foundation is solid for adding advanced features:
 
 ## 🎉 Success Metrics
 
-✅ **Working Web Application** - Deployed at <https://markhazleton.github.io/react-native-web-start>
+✅ **Working Web Application** - Deployed at <https://makeboldsolutions.github.io/react-native-web-start>
 ✅ **Mobile-Ready Configuration** - iOS and Android builds configured
 ✅ **TypeScript Integration** - 100% TypeScript with strict type checking
 ✅ **API Integration** - JokeAPI working with error handling
